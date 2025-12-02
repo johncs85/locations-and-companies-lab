@@ -31,6 +31,7 @@ ALLOWED_HOSTS = []
 # Application definition
 
 INSTALLED_APPS = [
+    'locations_api',
     'companies_api',
     'corsheaders',
     'rest_framework',
